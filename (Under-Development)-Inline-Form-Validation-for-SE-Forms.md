@@ -24,6 +24,7 @@
 
 * `required-email`
 * `required-date`
+* `required-numeric`
 * `required-phone`
 * `required-zip`
 * `required-zipPlusFour`
