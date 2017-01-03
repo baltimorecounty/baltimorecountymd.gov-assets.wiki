@@ -12,7 +12,7 @@
 1. Create a content inclusion with the following code in a HTML Snippet.
 
   ```HTML
-  <script src="/ToBeDetermined/forms.min.js"></script>
+  <script src="/sebin/h/v/forms.min.js"></script>
   <script>baltimoreCounty.utility.inlineFormValidation.init();</script>
   ```
 
