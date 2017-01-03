@@ -12,10 +12,10 @@
   $('#cleanupDate').addClass('required-date');
   ```
 
-1. Navigate to the form's page in SiteExecutive, and add following code in a HTML Snippet to the bottom of the page:
+1. Navigate to the form's page in SiteExecutive, and add following code in a HTML Snippet to the bottom of the page, making sure to update the path to *forms.min.js* and the form ID:
 
   ```HTML
-  <script src="/sebin/h/u/forms.min.js"></script>
+  <script src="/path/to/forms.min.js"></script>
   <script>baltimoreCounty.utility.inlineFormValidation.init('form ID goes here');</script>
   ```
 
