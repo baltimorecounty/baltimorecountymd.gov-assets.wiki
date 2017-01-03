@@ -6,6 +6,7 @@
 
 1. Add script to the form's advanced properties linking the field to the type of required validation you want.
 
+  ### Example
   ```JavaScript
   $('#email').addClass('required-email');
   $('#volunteers').addClass('required-numeric');
