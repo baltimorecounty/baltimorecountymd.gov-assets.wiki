@@ -12,13 +12,7 @@
 1. Create a content inclusion with the following code in a HTML Snippet.
 
   ```HTML
-  <script src="//cdnjs.cloudflare.com/ajax/libs/moment.js/2.17.1/moment.min.js"></script>
-  <script src="//cdnjs.cloudflare.com/ajax/libs/validate.js/0.11.1/validate.min.js"></script>
-  <script>
-      baltimoreCounty.utility.cdnFallback.load(validate, '/ToBeDetermined/validate.min.js', false);
-      baltimoreCounty.utility.cdnFallback.load(moment, '/ToBeDetermined/moment.min.js', false);
-  </script>
-  <script src="/ToBeDetermined/inline-form-validation.js"></script>
+  <script src="/ToBeDetermined/forms.min.js"></script>
   <script>baltimoreCounty.utility.inlineFormValidation.init();</script>
   ```
 
