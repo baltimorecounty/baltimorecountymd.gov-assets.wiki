@@ -18,7 +18,7 @@
       baltimoreCounty.utility.cdnFallback.load(validate, '/ToBeDetermined/validate.min.js', false);
       baltimoreCounty.utility.cdnFallback.load(moment, '/ToBeDetermined/moment.min.js', false);
   </script>
-  <script src="/wherever/inline-form-validation.js"></script>
+  <script src="/ToBeDetermined/inline-form-validation.js"></script>
   <script>baltimoreCounty.utility.inlineFormValidation.init();</script>
   ```
 
