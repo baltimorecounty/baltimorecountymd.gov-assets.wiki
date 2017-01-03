@@ -12,11 +12,14 @@ $('#cleanupDate').addClass('required-date');
 
 3. Add the following JavaScript to the bottom of the page:
 ```HTML
-<script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.17.1/moment.min.js"></script>
-<script>baltimoreCounty.cdnFallback.load(moment, '/wherever/moment.min.js', false);</script>
+<script src="//cdnjs.cloudflare.com/ajax/libs/moment.js/2.17.1/moment.min.js"></script>
 <script src="//cdnjs.cloudflare.com/ajax/libs/validate.js/0.11.1/validate.min.js"></script>
-<script>baltimoreCounty.cdnFallback.load(validate, '/wherever/validate.min.js', false);</script>
+<script>
+    baltimoreCounty.utility.cdnFallback.load(validate, '/ToBeDetermined/validate.min.js', false);
+    baltimoreCounty.utility.cdnFallback.load(moment, '/ToBeDetermined/moment.min.js', false);
+</script>
 <script src="/wherever/inline-form-validation.js"></script>
+<script>baltimoreCounty.utility.inlineFormValidation.init();</script>
 ```
 
 ### Validation classes:
