@@ -28,5 +28,7 @@
 * `required-phone`
 * `required-zip`
 * `required-zipPlusFour`
+* `required-list`
+* `required-checkbox-single`
 
 **Note:** Normal text fields do not require any setup beyond setting them to be *required* in SiteExecutive.
