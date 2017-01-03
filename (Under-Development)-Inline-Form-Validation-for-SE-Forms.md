@@ -6,11 +6,15 @@
 
 1. Add script to the form's advanced properties linking the field to the type of required validation you want.
 
-  ### Example
+  ### Examples
   ```JavaScript
   $('#email').addClass('required-email');
   $('#volunteers').addClass('required-numeric');
   $('#cleanupDate').addClass('required-date');
+
+  // Radio button lists and checkbox lists are setup by name instead of ID.
+  $('input[name=myCheckboxList]').addClass('required-list');
+  $('input[name=myRadioList]').addClass('required-list');
   ```
 
 1. Navigate to the form's page in SiteExecutive, and add following code in a HTML Snippet to the bottom of the page, making sure to update the path to *forms.min.js* and the form ID:
