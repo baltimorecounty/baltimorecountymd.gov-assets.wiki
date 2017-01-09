@@ -1,5 +1,7 @@
-## Instructions
+## Prerequisites
+* The baltimorecountymd.gov web service must be deployed to production.
 
+## Instructions
 1. Get playlist ID from YouTube.
 
 1. Add fancybox.css (Site Resources > Content_Inclusion > JQuery > FancyBox v2) to `<head>`.
