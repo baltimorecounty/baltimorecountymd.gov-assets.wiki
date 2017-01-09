@@ -1,7 +1,7 @@
 ## Instructions
 
-Get playlist ID from YouTube.
+1. Get playlist ID from YouTube.
 
-Add fancybox.css to `<head>`.
+1. Add fancybox.css (Site Resources > Content_Inclusion > JQuery > FancyBox v2) to `<head>`.
 
-Add sample code from the [README](https://github.com/baltimorecounty/baltimorecountymd.gov-assets/blob/youtube-playlist-gallery/js/README.md#youtube-playlist-gallery) file to your page in a HTML Snippet.
+1. Add sample code from the [README](https://github.com/baltimorecounty/baltimorecountymd.gov-assets/blob/youtube-playlist-gallery/js/README.md#youtube-playlist-gallery) file to your page in a HTML Snippet.
