@@ -1,6 +1,6 @@
 These instructions will help you to implement the new Accordion Menu in SiteExecutive. The Accordion Menu is meant to be used as a folder-level dynamic content component. 
 ## Instructions
-1. Create a content inclusion with the [sample code](https://github.com/baltimorecounty/baltimorecountymd.gov-assets/blob/accordion-menu/js/README.md#accordion-menu) from the README file. This sample code is a template you'll want to customize with links to pages you want included in the menu.
+1. Create a content inclusion with the [sample code](https://github.com/baltimorecounty/baltimorecountymd.gov-assets/blob/master/js/README.md#accordion-menu) from the README file. This sample code is a template you'll want to customize with links to pages you want included in the menu.
  
     1. When you add the sample code, and save, SE will strip out the `<button>` tags. You'll need to do the `<button>` tags as HTML Snippets. 
     
