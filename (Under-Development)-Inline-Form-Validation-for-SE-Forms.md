@@ -21,7 +21,7 @@
 
   ```HTML
   <script src="/path/to/forms.min.js"></script>
-  <script>baltimoreCounty.utility.inlineFormValidation.init('form ID goes here');</script>
+  <script>baltimoreCounty.inlineFormValidation.init('form ID goes here');</script>
   ```
 
 ### Validation classes:
