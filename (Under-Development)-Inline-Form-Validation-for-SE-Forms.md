@@ -1,10 +1,10 @@
 ## Instructions
 
-1. Edit the form, making sure all form fields that are set to be *required* in SiteExecutive have meaningful names in the *Field Name* field setting.
+1. Edit the form, making sure all form fields that are set to be *required* in SiteExecutive have meaningful names in the *Field Name* field setting. Additionally, make sure that all error message fields have a relevant task-based sentence instructing the user how the field should be filled.
 
 1. Make a note of your form's ID, which is the form's name in SiteExecutive. This is listed in the "Desktop" tab, in the "Details" area. It is also the name of the form in the "Advanced Forms" module's form list.
 
-1. Add script to the form's advanced properties linking the field to the type of required validation you want. (see below for Validation Classes and Examples).
+1. Add script to the form's "Advanced Properties > Include Inline JavaScript" field linking the field to the type of required validation you want (see below for Validation Classes and Examples).
 
 1. Navigate to the form's page in SiteExecutive, and add following code in a HTML Snippet to the bottom of the page, making sure to update the path to *forms.min.js* and the form ID.
 ```HTML
