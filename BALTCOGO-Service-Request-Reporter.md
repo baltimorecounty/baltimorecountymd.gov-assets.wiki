@@ -10,4 +10,4 @@ Example:
 
 ## Retrieving the form submission log file
 In order to get a copy of the form submission log file, you'll need to contact NSU, and request the following file from the web server:
-* c:\logs\formSubmissions.log
+* `c:\logs\formSubmissions.log`
