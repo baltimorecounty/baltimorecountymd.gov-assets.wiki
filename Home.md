@@ -5,3 +5,7 @@ This wiki contains guides to set up components on the [Baltimore County](https:/
 3. [[(Under Development) Inline Form Validation for SE Forms]]
 4. [[Spay/Neuter Discounted Fee Calculator]]
 5. [[YouTube Playlist Video Gallery]]
+
+## Other Guides
+1. [[CitySourced reporter]]
+2. [[CitySourced viewer]]
