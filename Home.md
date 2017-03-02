@@ -7,5 +7,5 @@ This wiki contains guides to set up components on the [Baltimore County](https:/
 5. [[YouTube Playlist Video Gallery]]
 
 ## Other Guides
-1. [[CitySourced reporter]]
-2. [[CitySourced viewer]]
+1. [[BALTCOGO Service Request Reporter]]
+2. [[BALTCOGO Service Request Follow-up Viewer]]
