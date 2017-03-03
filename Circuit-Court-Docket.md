@@ -3,7 +3,7 @@ This tool lists docket information for the circuit court.
 ## Installation Instructions
 
 1. Reference the following JavaScript file from your page's `<head>` tag, found in Sitre Resources > Assets > js > page-specific > Docket. this file must be referenced *after* `templateinside.min.js`.
-* `docket.min.js`
+    * `docket.min.js`
 
 1. Add the following HTML in a new HTML Snippet to your page:
 
