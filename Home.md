@@ -1,5 +1,7 @@
 This wiki contains guides to set up components on the [Baltimore County](https://baltimorecountymd.gov) web site.
-## Tooling
+
+## Standards and Tooling
+1. [[Feature Release Process]]
 1. [[Standard Tooling]]
 
 ## Installation Guides
