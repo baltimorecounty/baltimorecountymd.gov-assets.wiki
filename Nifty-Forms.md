@@ -1,4 +1,4 @@
-Nifty forms adds larger easier to use form elements to Site Executive Forms. By default there is no installation required, you just need to create a form through site executive and let it rip.
+Nifty forms adds larger easier to use form elements to Site Executive Forms. By default there is no installation required, you just need to create a form through Site Executive and let it rip.
 
 ## Installation Instructions
 In the case that you create a form and it is contained in a template that shows the browsers default inputs, you need to add Nifty Forms to the page's template.
