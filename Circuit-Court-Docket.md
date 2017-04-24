@@ -7,6 +7,7 @@ This tool lists docket information for the circuit court.
 
 1. Add the following HTML in a new HTML Snippet to your page:
     ```HTML
+    <h2 class="bc-docket-heading">Docket for <span id="docketDate"></span></h2>
     <table id="BACO_table" class="docket">
         <thead>
             <tr>
