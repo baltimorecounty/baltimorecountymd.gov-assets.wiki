@@ -12,6 +12,7 @@ This is the standard process for the release of web features.
     1. `git checkout master`
     1. `git merge <dev branch name>`
 1. Create a [release](https://github.com/baltimorecounty/baltimorecountymd.gov-assets/releases) for your feature(s), documenting what's being released or fixed.
+1. Create a "Release v1.x" branch from master. This will serve as the target branch for hotfixes.
 1. Coordinate the release materials with the team, and determine who will do the installation. 
 1. After the release, send out the release note to the team. 
 
