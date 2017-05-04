@@ -33,7 +33,7 @@ After following the above steps, you'll be on a **Content Administration** page.
 1. Click the **Insert Module** button (the icon is three blocks). 
 1. Select the "Content Viewlet" module. 
 1. For **Content Collection**, select the content type collection title you set up earlier. 
-1. For **Viewlet**, select "Two-column Carousel". It should be the only option available after you select the content type collection. 
+1. For **Viewlet**, select "Two-column-carousel". It should be the only option available after you select the content type collection. 
 1. For **Max Results to Show**, enter "999" to ensure all of your slides are shown.
 1. Save and Publish.
 
