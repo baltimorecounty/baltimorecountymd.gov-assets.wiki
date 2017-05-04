@@ -8,7 +8,7 @@ This wiki contains guides to set up components on the [Baltimore County](https:/
 1. [[Accordion Menu]]
 1. [[BALTCOGO Service Request Reporter]]
 1. [[BALTCOGO Service Request Follow-up Viewer]]
-1. [[Adding a Carousel to an Internal Page]]
+1. [[Carousels for Internal Pages]]
 1. [[Content Filters for Tables and Unordered Lists]]
 1. [[Circuit Court Docket]]
 1. [[(Under Development) Inline Form Validation for SE Forms]]
