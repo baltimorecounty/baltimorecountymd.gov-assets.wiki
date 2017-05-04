@@ -35,6 +35,15 @@ After following the above steps, you'll be on a **Content Administration** page.
 1. For **Content Collection**, select the content type collection title you set up earlier. 
 1. For **Viewlet**, select "Two-column-carousel". It should be the only option available after you select the content type collection. 
 1. For **Max Results to Show**, enter "999" to ensure all of your slides are shown.
+1. Switch to the HTML view of the page.
+1. Add `<div class="carousel-wrapper">` and `<div class="carousel">` wrapping tags around your carousel. Example:
+    ```HTML
+    <div class="carousel-wrapper">
+        <div class="carousel">
+            (SiteExecutive markup for the viewlet module)
+        </div>
+    </div>
+    ```
 1. Save and Publish.
 
 Congratulations! At this point, your carousel should be running smoothly on your page. 
