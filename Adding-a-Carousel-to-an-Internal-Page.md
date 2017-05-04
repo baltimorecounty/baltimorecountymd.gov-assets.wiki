@@ -5,7 +5,7 @@ Adding a carousel to an internal page is pretty straightforward, but does requir
 1. Navigate to Site Resources > Structured Content > Carousels, and make a folder for your carousel. 
 1. Select your folder and open the Folder Administration menu on the left side.
 1. Click "Deploy Content Type Collection". In the window that appears:
-    1. For **Type**, select "Carousels".
+    1. For **Type**, select "Internal Page Carousels".
     1. For **Title**, give your carousel an appropriate title.
     1. For **Template**, select "blank".
     1. For **URL Interpreter**, select "Date Oriented". 
