@@ -17,9 +17,10 @@ Adding a carousel to an internal page is pretty straightforward, but does requir
 After following the above steps, you'll be on a **Content Administration** page. 
 
 1. Click the **Create New Content** button.
-1. Enter a title, which will be the "headline" of the carousel slide.
-1. Enter a description, which will be the paragraph content of the carousel slide.
-1. Select an image for your slide, and add descriptive text to the **alt** field.
+1. Enter a **title**, which will be the "headline" of the carousel slide.
+1. Enter a **description**, which will be the paragraph content of the carousel slide.
+1. Select an **image** for your slide, and add descriptive text to the **alt** field.
+1. Enter the **sort order** for the slide. This is a number indicating where in the sequence the slide should appear.
 1. Click **Save and Preview**.
 
 ## Modify Existing Carousel Slides
