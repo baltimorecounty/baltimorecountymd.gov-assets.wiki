@@ -6,11 +6,11 @@ This is the standard process for the release of web features. (WORD MORE BETTER)
 1. Bring your development branch up to date with master, and them merge to master. 
     1. UPDATE YOUR LOCAL MASTER!!!
     1. `git checkout <dev branch name>`
-    1. `git merge master`
+    1. `git merge integration`
     1. Resolve conflicts.
     1. Commit.
-    1. Verify on the [branches](https://github.com/baltimorecounty/baltimorecountymd.gov-assets/branches) page that your branch is 0 commits behind master.
-    1. `git checkout master`
+    1. Verify on the [branches](https://github.com/baltimorecounty/baltimorecountymd.gov-assets/branches) page that your branch is 0 commits behind integration.
+    1. `git checkout integration`
     1. `git merge <dev branch name>`
 1. Perform a final test of your feature in dev, overwriting the main `templateinside.min.js` and `inside-responsive.min.css` files so you can do a quick smoke test with the site.
 1. Create a [release](https://github.com/baltimorecounty/baltimorecountymd.gov-assets/releases) for your feature(s), documenting what's being released or fixed.
