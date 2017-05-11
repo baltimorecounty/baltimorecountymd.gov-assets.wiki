@@ -1,4 +1,7 @@
 DRAFT
+
+Purpose of this document is to clarify the exact steps it takes to create a feature or resolve an issue.
+
 1. Get the latest integration branch `git checkout origin integration`
 1. Create feature or issue branch ` git checkout -b branch-name integration`
 1. Make Changes
