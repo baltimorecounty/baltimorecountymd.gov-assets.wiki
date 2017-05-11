@@ -1,5 +1,5 @@
 ## Process for releasing web features
-This is the standard process for the release of web features. 
+This is the standard process for the release of web features. (WORD MORE BETTER) Once the [[definition of done]] has been satisfied.
 
 1. Make sure your component is documented in the [Installation Guides](https://github.com/baltimorecounty/baltimorecountymd.gov-assets/wiki#installation-guides). Make sure you're documenting as if someone else will be following the directions. This should have already been done by now. Right?
 1. Confirm the release timing with the team.  
