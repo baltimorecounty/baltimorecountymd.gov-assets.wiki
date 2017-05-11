@@ -1,6 +1,10 @@
-To address a **single** issue do the following
-1. Pull latest into master: `git checkout master` then `git pull origin master`
-2. Branch from master, `git checkout -b issue-description master`
-3. Make changes and test (`git commit` and `git push`)
-4. Submit a pull request with at least one reviewer specified
-5. If approved, merge pull request into master
+DRAFT - Site Executive Specific
+
+1. Get the latest integration branch `git checkout origin integration`
+1. Create feature or issue branch ` git checkout -b branch-name integration`
+1. Make Changes
+1. Commit Changes and Push to Remote Repo `git commit` and `git push`
+1. Push any changes to dev (TODO: Document Mike Created)
+1. When you are happy with the changes, Submit a Pull Request from the feature/issue branch to the integration branch
+1. Pull request will need to be reviewed, and if approved merged to master by reviwer???
+1. Switch to integration branch and get the latest `git checkout origin integration`
