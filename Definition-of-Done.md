@@ -2,6 +2,7 @@
 
 We will only consider a feature to be a release candidate when the following conditions are met:
 
+* All code is committed 
 * Code review is complete
 * Code is covered by unit tests
 * All unit tests pass
