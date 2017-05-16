@@ -82,3 +82,59 @@ IE, Firefox and Chrome are browsers to test. In addition at least one mobile bro
 ### Expected Result
 1. Text should be smaller on the staging [page](http://staging.baltimorecountymd.gov/_Test/executivecitation.html) than on the production [page](http://www.baltimorecountymd.gov/Agencies/)
 
+## Test Case 5
+### Content Filter Enhancement - Results are Filtered
+Despite usability enhancements the content filter should still filter content as it previously did.
+
+### Precondition
+User filters data to find what they are looking for quickly
+
+### Assumption
+IE, Firefox and Chrome are browsers to test. In addition at least one mobile browser should also be tested.
+
+### Test Steps
+1. Navigate to the [test page](http://staging.baltimorecountymd.gov/_Test/apply.html)
+1. Place your cursor in the filter input just under the page title "Apply"
+1. Type "JOB"
+
+### Expected Result
+1. You should see two listings with the words "Job" in the title
+
+## Test Case 6
+### Content Filter Enhancement - Filter clears properly
+Despite usability enhancements the content filter should still filter content as it previously did.
+
+### Precondition
+User filters data to find what they are looking for quickly
+
+### Assumption
+IE, Firefox and Chrome are browsers to test. In addition at least one mobile browser should also be tested.
+
+### Test Steps
+1. Navigate to the [test page](http://staging.baltimorecountymd.gov/_Test/apply.html)
+1. Place your cursor in the filter input just under the page title "Apply"
+1. Type "marr"
+1. Select the "X" in the top right side of the filter input
+
+### Expected Result
+1. The list should show all items in the table
+1. The "X" should disappear and the filter input "marr" text should be cleared
+
+## Test Case 7
+### Content Filter Enhancement - User is notified that nothing matches their filter criteria 
+Despite usability enhancements the content filter should still filter content as it previously did.
+
+### Precondition
+User filters data to find what they are looking for quickly
+
+### Assumption
+IE, Firefox and Chrome are browsers to test. In addition at least one mobile browser should also be tested.
+
+### Test Steps
+1. Navigate to the [test page](http://staging.baltimorecountymd.gov/_Test/apply.html)
+1. Place your cursor in the filter input just under the page title "Apply"
+1. Type "horse permit"
+
+### Expected Result
+1. A message should display "No Search Results...Please Try Another Search"
+1. You should see an "X" on the right hand side of the filter input so that you can clear your search
