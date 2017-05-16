@@ -2,7 +2,7 @@
 The purpose of this document is to describe how you go about fixing a bug or implementing an enhancement or feature.
 
 ## Process
-1. Identify the work item
+1. Identify the work item (see [[Managing Work]])
 1. Navigate to your Local _integration_ branch `git checkout integration`
 1. Update your Local _integration_ branch `git pull`
 1. Create a branch for your work `git checkout -b <branch-name> integration`
@@ -18,4 +18,9 @@ The purpose of this document is to describe how you go about fixing a bug or imp
 
 ## Next Steps
 Once a pull request is submitted, your code will be reviewed by another member of the team. It will either be approved and merged by the reviewer or a comment will be made to make some adjustments. If successful, the work item needs to be moved into the Integration column for the active project. If extra work is required, repeat the process, until successful.
+
+## See Also
+* [[Getting Started as a Developer]]
+* [[Managing Work]]
+* [[Feature Release Process]]
  
