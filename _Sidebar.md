@@ -1,1 +1,1 @@
-*[[Standards-and-Tooling]]
+* [[Standards-and-Tooling]]
