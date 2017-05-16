@@ -59,3 +59,26 @@ IE, Firefox and Chrome are browsers to test. In addition at least one mobile bro
 ### Expected Result
 1. You should not see a scroll bar under any circumstances
 1. Homepage should look at it does at [www.baltimorecountymd.gov](http://www.baltimorecountymd.gov)
+
+## Test Case 4
+### Site autosearch text is too large on subpages
+The search text should be 16px
+
+### Precondition
+None
+
+### Assumption
+IE, Firefox and Chrome are browsers to test. In addition at least one mobile browser should also be tested.
+
+### Test Steps
+1. Navigate to the [test page](http://staging.baltimorecountymd.gov/_Test/executivecitation.html)
+1. Place your cursor in the search input at the top middle of the page
+1. Type "clo"
+1. You should see text 
+1. Open another browser tab and navigate to [http://www.baltimorecountymd.gov/Agencies/](http://www.baltimorecountymd.gov/Agencies/)
+1. Repeat steps 2 & 3
+1. Compare the text size between the two pages
+
+### Expected Result
+1. Text should be smaller on the staging [page](http://staging.baltimorecountymd.gov/_Test/executivecitation.html) than on the production [page](http://www.baltimorecountymd.gov/Agencies/)
+
