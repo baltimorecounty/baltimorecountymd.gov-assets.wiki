@@ -9,6 +9,8 @@ This document contains all the test cases for the Version 1.5 release.
 - [ ] [Test Case 6 - Content Filter Enhancement - Filter clears properly](#test-case-6)
 - [ ] [Test Case 7 - Content Filter Enhancement - User is notified that nothing matches their filter criteria](#test-case-7)
 
+Completed By `<name goes here>` on `<date goes here>`
+
 ## Test Case 1
 ### Nifty Forms – Request an Executive Citation
 A constituent should be able to successfully submit an Executive Citation.
