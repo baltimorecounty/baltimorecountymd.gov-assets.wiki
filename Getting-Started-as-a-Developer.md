@@ -40,3 +40,6 @@ You will need to do these steps the first time you setup the project. You might 
 
 1. Open terminal or command prompt to the root of your local repository
 2. Run the ``karma start`` command
+
+## Next Steps
+Congratulations, you are now ready to [do some work](https://github.com/baltimorecounty/baltimorecountymd.gov-assets/wiki/Doing-Work)
