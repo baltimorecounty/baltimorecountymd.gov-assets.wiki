@@ -1,7 +1,7 @@
-# Overview
+## Overview
 The purpose of this document is to describe how you go about fixing a bug or implementing an enhancement or feature.
 
-# Process
+## Process
 1. Identify the work item
 1. Navigate to your Local _integration_ branch `git checkout integration`
 1. Update your Local _integration_ branch `git pull`
@@ -16,5 +16,6 @@ The purpose of this document is to describe how you go about fixing a bug or imp
 1. Push your local changes to github `git push`
 1. Submit a [pull request](https://github.com/baltimorecounty/baltimorecountymd.gov-assets/branches) for your <branch-name> through the Github web app.
 
+## Next Steps
 Once a pull request is submitted, your code will be reviewed by another member of the team. It will either be approved and merged by the reviewer or a comment will be made to make some adjustments. If successful, the work item needs to be moved into the Integration column for the active project. If extra work is required, repeat the process, until successful.
  
