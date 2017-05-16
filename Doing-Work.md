@@ -2,7 +2,7 @@
 The purpose of this document is to describe how you go about fixing a bug or implementing an enhancement or feature.
 
 ## Process
-1. Identify the work item (see [[Managing Work]])
+1. Identify the work item (see [Adding Work](https://github.com/baltimorecounty/baltimorecountymd.gov-assets/wiki/Managing-Work#adding-work))
 1. Navigate to your Local _integration_ branch `git checkout integration`
 1. Update your Local _integration_ branch `git pull`
 1. Create a branch for your work `git checkout -b <branch-name> integration`
