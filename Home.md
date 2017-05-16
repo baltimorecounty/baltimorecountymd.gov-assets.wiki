@@ -6,6 +6,7 @@ This wiki contains guides to set up components on the [Baltimore County](https:/
 1. [[SiteExecutive Feature Development Patterns and Processes]]
 1. [[Standard Tooling]]
 1. [[Versioning a Release]]
+1. [[Getting Started as a Developer]]
 
 ## Installation Guides
 1. [[Accordion Menu]]
