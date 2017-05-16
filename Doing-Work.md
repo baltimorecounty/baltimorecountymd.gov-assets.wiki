@@ -7,7 +7,7 @@ The purpose of this document is to describe how you go about fixing a bug or imp
 1. Update your Local _integration_ branch `git pull`
 1. Create a branch for your work `git checkout -b <branch-name> integration`
 1. Make your changes `git commit`
-1. Run gulp task in the command line to create the distribution files 'gulp`
+1. Run gulp task in the command line to create the distribution files `gulp`
 1. Upload the required distribution files and test your changes on dev.baltimorecountymd.gov
 1. Once the changes look good on dev, navigate back to your local _integration_ branch `git checkout integration`
 1. Update _integration_ branch `git pull`
