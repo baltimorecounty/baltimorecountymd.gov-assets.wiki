@@ -4,3 +4,16 @@
 1. [[SiteExecutive Feature Development Patterns and Processes]]
 1. [[Standard Tooling]]
 1. [[Versioning a Release]]
+## Installation Guides
+1. [[Accordion Menu]]
+1. [[BALTCOGO Service Request Reporter]]
+1. [[BALTCOGO Service Request Follow-up Viewer]]
+1. [[Carousels for Internal Pages]]
+1. [[Content Filters for Tables and Unordered Lists]]
+1. [[Circuit Court Docket]]
+1. [[(Under Development) Inline Form Validation for SE Forms]]
+1. [[Nifty Tables]]
+1. [[Spay/Neuter Discounted Fee Calculator]]
+1. [[YouTube Playlist Video Gallery]]
+## How-To Guides
+1. [[BALTCOGO Service Request Reporter How-To Guide]]
