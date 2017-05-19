@@ -140,7 +140,7 @@ The county Report Destruction of Property renders and functions properly
 A supported browser is being used.
 
 ### Test Steps
-1. Navigate to the [test page](http://staging.baltimorecountymd.gov/_Test/executivecitation.html)
+1. Navigate to the [test page](http://staging.baltimorecountymd.gov/_Test/destructionofproperty.html)
 1. Go to the "Report Qualifications" section
 1. "Are there any known suspects?" < Select No
 1. "Is there any evidence?" < Select No
@@ -161,7 +161,7 @@ The county Report Destruction of Property renders and functions properly
 A supported browser is being used.
 
 ### Test Steps
-1. Navigate to the [test page](http://staging.baltimorecountymd.gov/_Test/executivecitation.html)
+1. Navigate to the [test page](http://staging.baltimorecountymd.gov/_Test/destructionofproperty.html)
 1. Go to the "Report Qualifications" section
 1. "Are there any known suspects?" < Select No
 1. "Is there any evidence?" < Select Yes
