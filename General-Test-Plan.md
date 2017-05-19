@@ -21,7 +21,7 @@ The county homepage renders properly
 A supported browser is being used.
 
 ### Test Steps
-1. Navigate to the [test homepage](http://staging.baltimorecountymd.gov/_Test/executivecitation.html)
+1. Navigate to the [test homepage](http://staging.baltimorecountymd.gov/)
 
 ### Expected Result
 1. Carousel renders and animates.
