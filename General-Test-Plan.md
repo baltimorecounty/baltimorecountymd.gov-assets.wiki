@@ -35,7 +35,7 @@ The county severe weather page renders properly
 A supported browser is being used.
 
 ### Test Steps
-1. Navigate to the [test page](http://staging.baltimorecountymd.gov/_Test/executivecitation.html)
+1. Navigate to the [test page](http://staging.baltimorecountymd.gov/_Test/severe-weather.html)
 
 ### Expected Result
 1. Current status of BCG displayed at top of page (usually a green check mark)
