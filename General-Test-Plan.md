@@ -92,7 +92,7 @@ The county fastrack from renders and works properly
 A supported browser is being used.
 
 ### Test Steps
-1. Navigate to the [test page](http://staging.baltimorecountymd.gov/_Test/executivecitation.html)
+1. Navigate to the [test page](http://staging.baltimorecountymd.gov/_Test/fasttrack)
 1. Fill out the form with test data
 1. Submit the form
 
