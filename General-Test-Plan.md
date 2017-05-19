@@ -107,7 +107,7 @@ The county Spay and Neuter Services Package renders properly
 A supported browser is being used.
 
 ### Test Steps
-1. Navigate to the [test page](http://staging.baltimorecountymd.gov/_Test/executivecitation.html)
+1. Navigate to the [test page](http://staging.baltimorecountymd.gov/_Test/spayneuter.html)
 1. Go to the bottom of the page to the section "Do You Qualify for a Discount Appointment?"
 1. "Are you a Baltimore County Resident?" < Select Yes
 1. "Are you a Baltimore County Resident?" < Select No
@@ -125,7 +125,7 @@ The county Spay and Neuter Services Package renders properly
 A supported browser is being used.
 
 ### Test Steps
-1. Navigate to the [test page](http://staging.baltimorecountymd.gov/_Test/executivecitation.html)
+1. Navigate to the [test page](http://staging.baltimorecountymd.gov/_Test/spayneuter.html)
 1. Go to the bottom of the page to the section "Do You Qualify for a Discount Appointment?"
 1. "Are you a Baltimore County Resident?" < Select No
 
