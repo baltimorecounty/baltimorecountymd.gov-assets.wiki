@@ -64,7 +64,7 @@ The county adopt a pet page renders properly
 A supported browser is being used.
 
 ### Test Steps
-1. Navigate to the [test page](http://staging.baltimorecountymd.gov/_Test/executivecitation.html)
+1. Navigate to the [test page](http://staging.baltimorecountymd.gov/_Test/pet-adoption.html)
 
 ### Expected Result
 1. List of adoptable pets loads
