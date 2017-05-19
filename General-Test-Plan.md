@@ -49,7 +49,7 @@ The county daily docket page renders properly
 A supported browser is being used.
 
 ### Test Steps
-1. Navigate to the [test page](http://staging.baltimorecountymd.gov/_Test/executivecitation.html)
+1. Navigate to the [test page](http://staging.baltimorecountymd.gov/_Test/docket.html)
 
 ### Expected Result
 1. Table shows next day’s court cases.
