@@ -40,6 +40,8 @@ A supported browser is being used.
 ### Expected Result
 1. Current status of BCG displayed at top of page (usually a green check mark)
 1. Individual agency statuses listed with icons in table below.
+1. Reducing the window to mobile size causes the table to shrink. Agency status icons disappear and the rows become color-coded instead.
+
 
 ## Test Case 3
 ### Circuit Court Daily Docket
@@ -55,6 +57,7 @@ A supported browser is being used.
 1. Table shows next day’s court cases.
 1. Rows are sortable.
 1. Content is filterable.
+1. Scrolling down page renders a back-to-top arrow in lower right corner. Selecting the arrows scrolls to top of page and arrow disappears.
 
 ## Test Case 4
 ### Adopt a Pet
@@ -67,8 +70,8 @@ A supported browser is being used.
 1. Navigate to the [test page](http://staging.baltimorecountymd.gov/_Test/pet-adoption.html)
 
 ### Expected Result
-1. List of adoptable pets loads
-1. Tabs are navigable
+1. List of adoptable pets loads.
+1. Tabs are navigable.
 
 ## Test Case 5
 ### Do Business in Baltimore County
@@ -86,7 +89,7 @@ A supported browser is being used.
 
 ## Test Case 6
 ### Fastrack Contact Webmaster Form
-The county fastrack from renders and works properly
+The county Fastrack from renders and works properly
 
 ### Assumption
 A supported browser is being used.
@@ -97,7 +100,8 @@ A supported browser is being used.
 1. Submit the form
 
 ### Expected Result
-1. Fastrack form can be submitted and initiates workflow. (TODO: how do we confirm the workflow?)
+1. Fastrack form can be submitted and initiates workflow.
+1. A confirmation email is generated to webmaster@baltimorecountymd.gov.
 
 ## Test Case 7
 ### Spay and Neuter Services Package - Eligible 
@@ -110,7 +114,7 @@ A supported browser is being used.
 1. Navigate to the [test page](http://staging.baltimorecountymd.gov/_Test/spayneuter.html)
 1. Go to the bottom of the page to the section "Do You Qualify for a Discount Appointment?"
 1. "Are you a Baltimore County Resident?" < Select Yes
-1. "Are you a Baltimore County Resident?" < Select No
+1. "Do you receive public assistance?" < Select No
 1. "What is your ZIP code?" < 21204
 1. Select "Check Eligibility" button
 
