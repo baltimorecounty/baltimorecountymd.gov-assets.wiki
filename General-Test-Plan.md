@@ -57,7 +57,7 @@ A supported browser is being used.
 1. Table shows next day’s court cases.
 1. Rows are sortable.
 1. Content is filterable.
-1. Scrolling down page renders a back-to-top arrow in lower right corner. Selecting the arrows scrolls to top of page and arrow disappears.
+1. Scrolling down the page renders a back-to-top arrow in lower right corner. Selecting the arrow scrolls to top of page and arrow disappears.
 
 ## Test Case 4
 ### Adopt a Pet
