@@ -1,4 +1,4 @@
-## Definition of Done for Web Features and Bug Fixes
+## Definition of Done - Web Features and Bug Fixes
 
 We will only consider a feature to be a release candidate when the following conditions are met:
 
