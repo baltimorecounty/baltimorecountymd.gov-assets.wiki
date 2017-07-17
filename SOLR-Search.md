@@ -7,9 +7,7 @@ This guide will assist in setting up the SOLR search engine built into SiteExecu
     1. In the _Name_ field, enter "Site Search".
     1. In the _Application_ dropdown, select "Search Application".
     1. Click _Save_.
-1. Set the page properties:
-    1. Title: Search-Results
-    1. Template: (select the template, presumably _red-inside_)
+1. Set the page properties as you wish, but make sure _Use Default Style_ is set to "no".
 
 ## Set up the search box
 
