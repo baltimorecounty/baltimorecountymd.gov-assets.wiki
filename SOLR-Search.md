@@ -1,6 +1,13 @@
-This guide will assist in setting up the SOLR search in SiteExecutive.
+This guide will assist in setting up the SOLR search engine built into SiteExecutive, including the auto-completing search box.
 
-## Set up the search engine
+## Set up the search application
+1. Navigate to the _folder_ where you want to create your search results page. 
+1. Open the _Folder Administration_ menu on the right side of the _Desktop_ tab.
+1. Click _Deploy Application_.
+    1. In the _Name_ field, enter "Site Search".
+    1. In the _Application_ dropdown, select "Search Application".
+    1. Click _Save_.
+1. 
 
 ## Set up the search box
 
