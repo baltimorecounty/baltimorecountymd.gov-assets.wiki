@@ -8,10 +8,12 @@ This guide will assist in setting up the SOLR search engine built into SiteExecu
     1. In the _Application_ dropdown, select "Search Application".
     1. Click _Save_.
 1. Set the page properties as you wish, but make sure _Use Default Style_ is set to "no".
+1. Reference the following CSS file from the new search results page's `<head>` tag:
+    * Site Resources > Assets > stylesheets > Page Specific > SOLR-Search-Results > search-results.min.css
 
 ## Set up the search box
 
-1. Create a HTML file with the following content: 
+1. Create an HTML file with the following content: 
     ```HTML
     <div class="search-text">
         <form id="search-form" class="search-form" action="/_test/solr/DotGovSearch">
