@@ -28,4 +28,5 @@ This guide will assist in setting up the SOLR search engine built into SiteExecu
     </div> 
     ```
 
-1. Using the HTML file you created, replace the following file: Site Resources > Content_Inclusion > SEtemplates > Shared > search.html
+1. Using the HTML file you created, replace the following file: 
+    * Site Resources > Content_Inclusion > SEtemplates > Shared > search.html
