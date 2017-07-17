@@ -3,11 +3,13 @@ This guide will assist in setting up the SOLR search engine built into SiteExecu
 ## Set up the search application
 1. Navigate to the _folder_ where you want to create your search results page. 
 1. Open the _Folder Administration_ menu on the right side of the _Desktop_ tab.
-1. Click _Deploy Application_.
+1. Click _Deploy Application_, and make the following application settings:
     1. In the _Name_ field, enter "Site Search".
     1. In the _Application_ dropdown, select "Search Application".
     1. Click _Save_.
-1. 
+1. Set the page properties:
+    1. Title: Search-Results
+    1. Template: (select the template, presumably _red-inside_)
 
 ## Set up the search box
 
