@@ -1,4 +1,4 @@
-The severe weather alert box works automatically when it finds a `.callout` box wrapping a `<div>` with an id of `severeweatherclosing`. It reads the first paragraph, and if it finds the word "open", the callout is hidden.
+The severe weather alert box works automatically when it finds a `.callout` box wrapping a `<div>` with an id of `severeweatherclosing`. It reads the first paragraph, and if it doesn't find the word "open", the callout is displayed.
 
 Example:
 
