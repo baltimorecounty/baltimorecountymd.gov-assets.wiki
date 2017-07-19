@@ -1,4 +1,4 @@
-# How to Add a Pet Feed
+# Overview
 In the [Animal Services](http://www.baltimorecountymd.gov/Agencies/animalservices/index.html) section of the county website, we have several different feeds for pets (lost, adoptable). This guide describes how to add one of these feed to a page in the site without going into super duper detail.
 
 ## Instructions
