@@ -4,10 +4,10 @@ In the [Animal Services](http://www.baltimorecountymd.gov/Agencies/animalservice
 ## Instructions
 
 ### Step 1 - Create the page
-Add or identify the page you want to include the feed
+Add or identify the page you want to include the feed. If the page is similar to an existing pet list, go ahead and copy that page, should be pretty easy to update. If you do this, some of the steps below should be already done as well.
 
-### Step 2 - Add content
-Add any required content to the page
+### Step 2 - Add/Edit content
+Pretty straightforward here, adjust any content as needed
 
 ### Step 3 - Add tabs
 For now we are using tabs to allow the user to switch between different types of animals. You will need to place an html snippet in your page directly above where you want to display your results. 
