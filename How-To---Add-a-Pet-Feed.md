@@ -32,7 +32,7 @@ Add a container to the page where you want to show the list. You will need to ad
 **Example**
 ```html
 <div class="list-container">
-<div class="adoptable-pet-list">&nbsp;</div><!-- this is where the data will go -->
+  <div class="adoptable-pet-list">&nbsp;</div><!-- this is where the data will go -->
 </div>
 ```
 
