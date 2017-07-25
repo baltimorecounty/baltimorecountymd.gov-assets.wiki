@@ -43,7 +43,7 @@ You will need to add the following dependencies to the head section of your page
 * [BcList](/sebin/j/l/bc.list.test.js) - /sebin/j/l/bc.list.test.js
 
 ### Step 6 - Create your feed specific JavaScript file
-This process can be improved but for now copy a file like [this](http://www.baltimorecountymd.gov/sebin/b/n/adopted-pets.js) and modify it to your needs. You will need to talk to the developer to get the url of the data. Be sure to use the same ```containerClass``` and selectors throughout the javascript or some features may not work. You will want to upload it to the cms once this has been completed
+This process can be improved but for now copy a file like [this](https://github.com/baltimorecounty/baltimorecountymd.gov-assets/blob/integration/js/page-specific/animal-services/lost-pets.js) and modify it to your needs. You will need to talk to the developer to get the url of the data. Be sure to use the same ```containerClass``` and selectors throughout the javascript or some features may not work. You will want to upload it to the cms once this has been completed
 
 ### Step 7 - Add your JavaScript file to your page
 Add the file you just added to the head of your page
