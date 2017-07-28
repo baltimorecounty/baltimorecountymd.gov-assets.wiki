@@ -8,7 +8,7 @@ Keeping concept of [SOLID](https://medium.com/@cramirez92/s-o-l-i-d-the-first-5-
 //Depends on the bc namespacer utility
 namespacer('baltimoreCounty.folder');
 
-baltimoreCounty.folder.module = (function ($) {
+baltimoreCounty.folder.module = (function (externalModuleAlias) {
   function doSomething() {
     //...do something
   };
@@ -20,7 +20,7 @@ baltimoreCounty.folder.module = (function ($) {
   return {
     init: init
   };
-})(jQuery);
+})(externalModuleIdentifier);
 
 // On Dom Read
 $(function () {
