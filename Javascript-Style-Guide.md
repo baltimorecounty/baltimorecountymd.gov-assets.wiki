@@ -1,7 +1,7 @@
 ## Style Guide
 As to not reivent the wheel, we use the [Airbnb Style Guide](https://github.com/airbnb/javascript) with some slight modifications which can be seen below.
 
-## Patterns
+### Patterns
 Keeping concept of [SOLID](https://medium.com/@cramirez92/s-o-l-i-d-the-first-5-priciples-of-object-oriented-design-with-javascript-790f6ac9b9fa) in mind, use the [revealing module pattern](https://addyosmani.com/resources/essentialjsdesignpatterns/book/#revealingmodulepatternjavascript) when writing javascript.
 
 ```javascript
