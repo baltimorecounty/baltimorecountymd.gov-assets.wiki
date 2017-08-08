@@ -11,11 +11,11 @@ namespacer('baltimoreCounty.folder');
 baltimoreCounty.folder.module = (function (externalModuleAlias) {
   function doSomething() {
     //...do something
-  };
+  }
 
   function init() {
     doSomething();
-  };
+  }
 
   return {
     init: init
