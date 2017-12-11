@@ -16,7 +16,7 @@ _**All releases must be authorized by Heather List or Dan Fox.**_
     1. `git merge <dev branch name>`
 1. Perform a final test of your feature in dev, overwriting the main `templateinside.min.js` and `inside-responsive.min.css` files so you can do a quick smoke test with the site.
 1. Create a [release](https://github.com/baltimorecounty/baltimorecountymd.gov-assets/releases) for your feature(s), documenting what's being released or fixed.
-1. Create a "Release v1.x" branch from master. This will serve as the target branch for hotfixes.
+1. Merge Integration into Master. 
 1. Coordinate the release materials with the team, and determine who will do the installation. 
 1. After the release, send out the release note to the team. 
 
