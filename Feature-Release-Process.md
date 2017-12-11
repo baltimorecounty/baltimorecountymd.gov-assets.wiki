@@ -6,7 +6,7 @@ _**All releases must be authorized by Heather List or Dan Fox.**_
 1. Make sure your component is documented in the [Installation Guides](https://github.com/baltimorecounty/baltimorecountymd.gov-assets/wiki#installation-guides). Make sure you're documenting as if someone else will be following the directions. This should have already been done by now. Right?
 1. Confirm the release timing with the team. 
 1. Bring your development branch up to date with master, and them merge to master. 
-    1. UPDATE YOUR LOCAL MASTER!!!
+    1. UPDATE YOUR LOCAL MASTER AND INTEGRATION!!!
     1. `git checkout <dev branch name>`
     1. `git merge integration`
     1. Resolve conflicts.
