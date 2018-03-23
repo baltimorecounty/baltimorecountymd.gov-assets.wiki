@@ -29,3 +29,15 @@ $(function () {
 });
 ```
 **Note**: namespacer can be found [here](https://github.com/baltimorecounty/baltimorecountymd.gov-assets/blob/integration/js/utility/namespacer.js)
+
+## Styles
+Some of our styles differ from Airbnb, follow this section below
+
+## Ternaries
+Ternaries should match the following format:
+
+```javascript
+const myTest = isDog
+  ? "You are greatest animal in the world"
+  : "You are not a dog and that's ok";
+```
