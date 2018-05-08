@@ -28,5 +28,5 @@ This wiki contains guides to set up components on the [Baltimore County](https:/
 1. [[How To Add an Animal Services Pet Feed]]
 
 ## Test Plans
-[[BaltCoGo Reporter]]
+1. [[BaltCoGo Reporter]]
 
