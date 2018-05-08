@@ -33,13 +33,13 @@ https://www.baltimorecountymd.gov/iwant/report.html
 ### Animal Services
 1. Select Pets and Animals Issue.
 1. Select any sub-category.
-1. Verify additional fields appear and disappear based on selections: Pet Type, Other Pet Type, Pet Sex, Primary Animal Color, Primary Animal Breed
+1. Verify additional fields appear and disappear based on selections: Pet Type, Other Pet Type, Pet Sex, Primary Animal Color, Primary Animal Breed.
 1. Verify that *Next* can only be selected if all required fields are completed.
 
 ### Website Issue
 1. Verify that selecting **Website Issue** immediately eliminates the second panel from the status bar.
 1. Verify that **Next** can only be selected if all required fields are complete.
-1. Verify that selecting Next advances to the next panel, **Provide Your Contact Information.** The usual second panel, Add a Location, is skipped.
+1. Verify that selecting Next advances to the next panel, **Provide Your Contact Information.** The usual second panel, **Add a Location**, is skipped.
 
 ### Accela Service Request Types
 Request types that are integrated with Accela require additional contact information. Verify these request types include fields for First Name, Last Name, Street Address, City, ZIP, Email Address and Phone on the final panel:
@@ -50,7 +50,15 @@ Request types that are integrated with Accela require additional contact informa
 
 ## Direct Linking via URI Query
 Verify the following links open the reporter with pre-selected categories:
-* https://www.baltimorecountymd.gov/iwant/report.html?categoryId=1011072
-* https://www.baltimorecountymd.gov/iwant/report.html?categoryId=1010169
-* https://www.baltimorecountymd.gov/iwant/report.html?categoryId=1010152
+* **Roads and Sidewalks > Pothole:** https://www.baltimorecountymd.gov/iwant/report.html?categoryId=1011072
+* **Animal Complaints > No sub-category selected:** https://www.baltimorecountymd.gov/iwant/report.html?categoryId=1010169
+* **Neighborhood Issue > No sub-category selected:** https://www.baltimorecountymd.gov/iwant/report.html?categoryId=1010152
 
+## Verify Submission and Lookup Process
+1. Complete a website issue report as described above.
+1. Select **File Your Report.**
+1. Verify a loading spinner appears briefly, followed by a green callout button indicating success.
+1. Log in to the CitySourced console and verify the report was submitted, and that the fields are mapped correctly.
+1. Verify you received an email with the issue number.
+1. Visit www.baltimorecountymd.gov/followup and verify the number works.
+1. When testing is complete, close the issue in CitySourced.
