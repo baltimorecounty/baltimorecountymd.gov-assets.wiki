@@ -31,14 +31,13 @@ https://www.baltimorecountymd.gov/iwant/report.html
 1. Return to the first panel.
 1. Verify that selecting different top-level categories changes the sub-category.
 
-Animal Services
-
+### Animal Services
 1. Select Pets and Animals Issue.
 1. Select any sub-category.
 1. Verify additional fields appear and disappear based on selections: Pet Type, Other Pet Type, Pet Sex, Primary Animal Color, Primary Animal Breed
 1. Verify that *Next* can only be selected if all required fields are completed.
 
-Website Problem
+### Website Problem
 1. Verify that selecting **Website Issue** immediately eliminates the second panel from the status bar.
 1. Verify that **Next** can only be selected if all required fields are complete.
 1. Verify that selecting Next advances to the next panel, **Provide Your Contact Information.** The usual second panel, Add a Location, is skipped.
