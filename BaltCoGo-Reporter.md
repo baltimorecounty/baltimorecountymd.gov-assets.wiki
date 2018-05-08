@@ -5,6 +5,7 @@ https://www.baltimorecountymd.gov/iwant/report.html
 ### First Panel
 
 1. On initial load, select **Next.** Verify that inline error messages appear and you cannot advance to the next panel.
+1. Verify that selecting different top-level categories changes the sub-category.
 1. Select **Budget and Finance**, then **Property Taxes**, then enter a test description. Verify that error messages disappear as you complete the form.
 1. Select **Next** and verify you advance to the next panel.
 1. Select **Previous** and verify you return to the previous panel with your selections still intact. 
@@ -28,8 +29,6 @@ https://www.baltimorecountymd.gov/iwant/report.html
 1. Do not submit the issue.
 
 ## Verify Conditional Behavior
-1. Return to the first panel.
-1. Verify that selecting different top-level categories changes the sub-category.
 
 ### Animal Services
 1. Select Pets and Animals Issue.
@@ -37,9 +36,21 @@ https://www.baltimorecountymd.gov/iwant/report.html
 1. Verify additional fields appear and disappear based on selections: Pet Type, Other Pet Type, Pet Sex, Primary Animal Color, Primary Animal Breed
 1. Verify that *Next* can only be selected if all required fields are completed.
 
-### Website Problem
+### Website Issue
 1. Verify that selecting **Website Issue** immediately eliminates the second panel from the status bar.
 1. Verify that **Next** can only be selected if all required fields are complete.
 1. Verify that selecting Next advances to the next panel, **Provide Your Contact Information.** The usual second panel, Add a Location, is skipped.
 
+### Accela Service Request Types
+Request types that are integrated with Accela require additional contact information. Verify these request types include fields for First Name, Last Name, Street Address, City, ZIP, Email Address and Phone on the final panel:
+* Building and Development
+* Neighborhood
+* Pets and Animals
+* Unregistered Rental Property
+
+## Direct Linking via URI Query
+Verify the following links open the reporter with pre-selected categories:
+* https://www.baltimorecountymd.gov/iwant/report.html?categoryId=1011072
+* https://www.baltimorecountymd.gov/iwant/report.html?categoryId=1010169
+* https://www.baltimorecountymd.gov/iwant/report.html?categoryId=1010152
 
