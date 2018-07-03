@@ -60,6 +60,12 @@ Verify the following links open the reporter with pre-selected categories:
 * **Animal Complaints > No sub-category selected:** https://www.baltimorecountymd.gov/iwant/report.html?categoryId=1010169
 * **Neighborhood Issue > No sub-category selected:** https://www.baltimorecountymd.gov/iwant/report.html?categoryId=1010152
 
+## Verify Conditional Notes
+1. Select various issues.
+1. Verify that a yellow callout box appears as soon as an issue is selected. (Not all issues will have conditional notes.)
+1. Verify the conditional text is relevant to the issue that's currently displayed.
+1. Verify that text changes when different issues are selected.
+
 ## Verify Submission and Lookup Process
 1. Complete a website issue report as described above.
 1. Select **File Your Report.**
