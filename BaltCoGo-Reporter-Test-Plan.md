@@ -1,9 +1,9 @@
 https://www.baltimorecountymd.gov/iwant/report.html
 
-1. [[Verify Basic Functionality|#verify-basic-functionality]]
-1. [[Verify Conditional Functionality|BaltCoGo-Reporter#verify-conditional-functionality]]
-1. [[Direct Linking via URL Query|BaltCoGo-Reporter#direct-linking-via-url-query]]
-1. [[Verify Submission and Lookup Process|BaltCoGo-Reporter#verify-submission-and-lookup-process]]
+1. [[Verify Basic Functionality|BaltCoGo-Reporter-Test-Plan#verify-basic-functionality]]
+1. [[Verify Conditional Functionality|BaltCoGo-Reporter-Test-Plan#verify-conditional-functionality]]
+1. [[Direct Linking via URL Query|BaltCoGo-Reporter-Test-Plan#direct-linking-via-url-query]]
+1. [[Verify Submission and Lookup Process|BaltCoGo-Reporter-Test-Plan#verify-submission-and-lookup-process]]
 
 
 ## Verify Basic Functionality
