@@ -26,7 +26,7 @@ Unless noted below, all web pages are standard Site Executive content pages.
   <tr>
     <td><a href="https://www.baltimorecountymd.gov/agencies/animalservices/spay-neuter.html#request">Animal Services Spay/Neuter Calculator</a></td>
     <td>JavaScript File</td>
-    <td><ul><li>The spay/neuter calculator is a small React-based decision tree.<li>The decision logic is maintained a separate, more human-readable file that can be updated by Web Services.<li>Updates generally occur a few times a year when the agency's grant offerings and eligibility requirements change.</ul></td>
+    <td><ul><li>The spay/neuter calculator is a small React-based decision tree.<li>The decision logic is maintained in a more <a href="http://resources.baltimorecountymd.gov/Assets/js/page-specific/animal-services/spay-neuter/spay-neuter.questionnaire.js">human-readable JS file</a> that can be updated by Web Services.<li>Updates generally occur a few times a year when the agency's grants and eligibility requirements change.</ul></td>
   </tr>
 </table>
 
