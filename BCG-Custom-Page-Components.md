@@ -38,10 +38,13 @@ Unless noted below, all web pages are standard Site Executive content pages.
     <th>Details</th>
   </tr>
  <tr>
-    <td><a href="https://www.governmentjobs.com/careers/baltimorecounty">Neogov</a></td>
+    <td><a href="https://www.governmentjobs.com/careers/baltimorecounty">Job Applications (Neogov)</a></td>
     <td>External Tool</td>
-    <td><ul><li>Neogov is Baltimore County's HR application, hosted outside of the BCG site by www.governmentjobs.com.<li>Web Services can control basic brand elements including colors, logo and header image.<li>The UI cannot be customized, but< is generally usable, accessible and standards-compliant.</ul></td>
+    <td><ul><li>Neogov is Baltimore County's HR application, hosted outside of the BCG site by www.governmentjobs.com.<li>Web Services can control basic brand elements including colors, logo and header image.<li>The UI cannot be customized, but is generally usable, accessible and standards-compliant.</ul></td>
   </tr>
-  <tr>
+ <tr>
+    <td><a href="https://baltimorecountymd.t2hosted.com/Account/Portal">Citation Payments (T2 Flexport)</a></td>
+    <td>External Tool</td>
+    <td><ul><li>Flexport is Baltimore County's hosted online payment system for parking, red light and speed camera tickets.<li>Web Services has very limited control over visual elements such as banner image and link accent color.<li>Some text and UI microcopy can be edited via an admin console. </td>
   </tr>
 </table>
