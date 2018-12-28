@@ -17,13 +17,13 @@ Core functionality and conditional features are controlled via a number of JSON 
     <td><code>name</code></td>
     <td>string</td>
     <td>Yes</td>
-    <td>Category or issue label that appears in the UI and back-end. Must map exactly to the label in CitySourced unless the <code>parentName</code> property is also defined.<br></td>
+    <td>Category or issue label that appears in the UI and back-end. Must match the issue label in CitySourced unless a <code>parentName</code> property is also defined.<br></td>
   </tr>
   <tr>
     <td><code>id</code></td>
     <td>string</td>
     <td>Yes</td>
-    <td>Unique CitySourced ID. Must map exactly to the label in CitySourced unless the <code>parentName</code> property is also defined.<br><br>Note: Dummy ids (<code>D123456</code>) are acceptable for issues that do not map to CitySourced.</td>
+    <td>Unique CitySourced ID. Must match the issue ID in CitySourced unless the <code>parentName</code> property is also defined.<br><br>Note: Dummy ids (<code>D123456</code>) are acceptable for issues that do not map to CitySourced.</td>
   </tr>
   <tr>
     <td><code>types</code></td>
