@@ -1,8 +1,10 @@
-## Editing the categories
+## Editing Categories
 The categories for the Reporter are in [JSON](https://en.wikipedia.org/wiki/JSON) format, and are stored in SiteExecutive's Site Resources. 
 * Site Resources > Assets > js > page-specific > CitySourced > categories.json
 
 ## JSON Properties
+
+Core functionality and conditional features are controlled via a number of JSON properties.
 
 <table>
   <tr>
