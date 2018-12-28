@@ -17,13 +17,13 @@ Core functionality and conditional features are controlled via a number of JSON 
     <td><code>name</code></td>
     <td>string</td>
     <td>Yes</td>
-    <td>Category or issue label. Must map exactly to the label in CitySourced unless a parentName is also used.<br></td>
+    <td>Category or issue label that appears in the UI and back-end. Must map exactly to the label in CitySourced unless the <code>parentName</code> property is also defined.<br></td>
   </tr>
   <tr>
     <td><code>id</code></td>
     <td>string</td>
     <td>Yes</td>
-    <td>Unique CitySourced ID. Must map exactly to the ID in CitySourced unless a parentName is also used.<br><br>Note: Dummy IDs (D######) are acceptable for issues that do not map to CitySourced.</td>
+    <td>Unique CitySourced ID. Must map exactly to the label in CitySourced unless the <code>parentName</code> property is also defined.<br><br>Note: Dummy ids (<code>D123456</code>) are acceptable for issues that do not map to CitySourced.</td>
   </tr>
   <tr>
     <td><code>types</code></td>
@@ -47,7 +47,7 @@ Core functionality and conditional features are controlled via a number of JSON 
     <td><code>shouldDisableForm</code></td>
     <td>boolean</td>
     <td>No (default: false)</td>
-    <td>Disables form from further completion and submission. Intended for issues that should not be submitted online. Always pair with a <code>note</code>.<br></td>
+    <td>Disables form from further completion and submission. Intended for issues that should not be submitted online. Always use with a <code>note</code>.</td>
   </tr>
   <tr>
     <td><code>parentName</code></td>
@@ -59,16 +59,16 @@ Core functionality and conditional features are controlled via a number of JSON 
     <td><code>parentId</code></td>
     <td>integer</td>
     <td>No</td>
-    <td>Use in conjunction with <code>parentName</code>. Use this option when an issue should have different parent in the UI than its native parent in CitySourced.</td>
+    <td>Use in conjunction with <code>parentName</code>. Use this option when an issue should have a different parent in the UI than its native parent in CitySourced.</td>
   </tr>
 </table>
 
-## Link-to-category dropdown pre-select
-You can pre-select categories by appending a `categoryId` querystring value to the Reporter's URL. The category IDs can be looked up in the category JSON file (see entry on editing categories).
+## Direct Link to Preselected Category
+You can preselect categories by appending a `categoryId` querystring value to the Reporter's URL. The category IDs can be looked up in the category JSON file (see entry on editing categories).
 
 Example:
 * `http://www.baltimorecountymd.gov/path/to/reporter.html?categoryId=1022244`
 
-## Retrieving the form submission log file
+## Retrieving Form Submission Logs
 In order to get a copy of the form submission log file, you'll need to contact NSU, and request the following file from the web server:
 * `c:\logs\formSubmissions.log`
