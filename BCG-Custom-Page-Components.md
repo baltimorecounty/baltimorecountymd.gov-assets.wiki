@@ -12,7 +12,7 @@ Unless noted below, all web pages are standard Site Executive content pages.
   <tr>
     <td><a href="https://www.bcpl.info/blog">"BaltCoGo" Problem Reporter</a></td>
     <td>JSON Data File and CitySourced API</td>
-    <td><ul><li>Front-end UI is an Angular SPA.<li>Data is passed via the <a href="https://services.baltimorecountymd.gov/swagger/ui/index#!/BaltCoGo/CreateReport_Post">BCG web service</a> to the CitySourced API.<li>Categories and issue types are controlled via a <a href="http://resources.baltimorecountymd.gov/Assets/js/page-specific/BaltCoGo/categories.json">JSON file</a> maintained by Web Services.</ul></td>
+    <td><ul><li>Front-end UI is an Angular SPA.<li>Data is passed via the <a href="https://services.baltimorecountymd.gov/swagger/ui/index#!/BaltCoGo/CreateReport_Post">BCG web service</a> to the CitySourced API.<li>Categories and issue types are controlled via a <a href="http://resources.baltimorecountymd.gov/Assets/js/page-specific/BaltCoGo/categories.json">JSON file</a> maintained by Web Services.<li><a href="https://github.com/baltimorecounty/baltimorecountymd.gov-assets/wiki/BaltCoGo-Service-Request-Reporter-Configuration">View full information on front-end configuration.</a></ul</td>
   </tr>
 </table>
 
