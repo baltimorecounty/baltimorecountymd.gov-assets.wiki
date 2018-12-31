@@ -8,6 +8,11 @@ The docket page has a few moving parts, including the data file, API, and page.
 1. **Web Service** - The .gov web service parses the data file, and outputs the docket info as JSON.
 1. **Client** - The `docket.min.js` file digests the JSON and populates a handlebars template on the daily docket page.
 
+## Behavior
+
+* New data files are provided by the vendor twice a day. The web service checks for a new data file and refreshes data every 5 minute (TODO: Confirm this.)
+* If no file is available, an alert is displayed indicating that information will be posted for the next court session as soon as it is available. (We phrase it this way because there's no way to know if the data isn't showing because of a system failure or because the court is closed due to holiday. Both scenarios result in a missing file on the server.)
+
 ## Installation Instructions
 
 1. Reference the following JavaScript file from your page's `<head>` tag, found in Site Resources > Assets > js > page-specific > Docket:
