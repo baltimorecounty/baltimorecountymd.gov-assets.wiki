@@ -4,7 +4,7 @@ The categories for the Reporter are in [JSON](https://en.wikipedia.org/wiki/JSON
 
 ## JSON Properties
 
-Core functionality and conditional features are controlled via a number of JSON properties.
+Core functionality and optional features are controlled via number JSON.
 
 <table>
   <tr>
@@ -41,7 +41,7 @@ Core functionality and conditional features are controlled via a number of JSON 
     <td><code>note</code></td>
     <td>string, HTML enabled</td>
     <td>No</td>
-    <td>Renders a conditional message to provide additional detail to the user.</td>
+    <td>Renders a conditional message to provide additional detail to the user upon selecting an issue type.</td>
   </tr>
   <tr>
     <td><code>shouldDisableForm</code></td>
@@ -64,10 +64,10 @@ Core functionality and conditional features are controlled via a number of JSON 
 </table>
 
 ## Direct Link to Preselected Category
-You can preselect categories by appending a `categoryId` querystring value to the Reporter's URL. The category IDs can be looked up in the category JSON file (see entry on editing categories).
+You can preselect categories by appending a `categoryId` querystring value to the Reporter's URL. The category IDs can be found up in the category JSON file.
 
 Example:
-* `http://www.baltimorecountymd.gov/path/to/reporter.html?categoryId=1022244`
+* `https://www.baltimorecountymd.gov/iwant/report.html?categoryId=1022244`
 
 ## Retrieving Form Submission Logs
 In order to get a copy of the form submission log file, you'll need to contact NSU, and request the following file from the web server:
