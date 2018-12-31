@@ -10,7 +10,7 @@ The docket page has a few moving parts, including the data file, API, and page.
 
 ## Behavior
 
-* New data files are provided by the vendor twice a day. The web service checks for a new data file and refreshes data every 5 minute (TODO: Confirm this.)
+* New data files are provided by the vendor twice a day. The web service checks for a new data file and refreshes its cache every 5 minute (TODO: Confirm this.)
 * If no file is available, an alert is displayed indicating that information will be posted for the next court session as soon as it is available. (We phrase it this way because there's no way to know if the data isn't showing because of a system failure or because the court is closed due to holiday. Both scenarios result in a missing file on the server.)
 
 ## Installation Instructions
