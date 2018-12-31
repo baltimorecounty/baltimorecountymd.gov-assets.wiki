@@ -33,7 +33,7 @@ Unless noted below, all web pages are standard Site Executive content pages.
     <td><a href="https://www.baltimorecountymd.gov/Agencies/circuit/dailydocket/index.html">Daily Docket</a></td>
     <td>.DAT file via BCG Web Service</td>
     <td><ul><li>The docket file is provided via a vendor and pulled via another server.<li>The data is parsed by our web service, output as JSON and displayed on the web via a Handlebars template.<li>Because the data is vendor provided, we cannot change the content in any way.</ul>
-<p><a href=https://github.com/baltimorecounty/baltimorecountymd.gov-assets/wiki/Circuit-Court-Docket">More information on front-end configuration.</a></p></td>
+<p><a href="https://github.com/baltimorecounty/baltimorecountymd.gov-assets/wiki/Circuit-Court-Docket">More information on front-end configuration.</a></p></td>
   </tr>
 </table>
 
