@@ -4,9 +4,9 @@ This tool lists docket information for the circuit court.
 
 The docket page has a few moving parts, including the data file, API, and page.
 
-1. **Data File** - bacoinfax.dat is pulled from another server (see the .gov's web service config for the IP). 
-1. **Web Service** - The .gov web service parses the data file, and outputs the docket info as JSON.
-1. **Client** - The `docket.min.js` file digests the JSON and populates a handlebars template on the daily docket page.
+1. **Data File**: bacoinfax.dat is pulled from another server (see the .gov's web service config for the IP). 
+1. **Web Service**: [BCG web service](https://services.baltimorecountymd.gov/swagger/ui/index#!/Circuit32Court/Docket_Get) parses the data file, and outputs the docket info as JSON.
+1. **Client**: The `docket.min.js` file digests the JSON and populates a handlebars template on the [Daily Docket page](https://www.baltimorecountymd.gov/Agencies/circuit/dailydocket/index.html).
 
 ## Behavior
 
