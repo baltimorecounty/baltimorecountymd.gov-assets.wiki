@@ -12,7 +12,8 @@ Unless noted below, all web pages are standard Site Executive content pages.
   <tr>
     <td><a href="https://www.bcpl.info/blog">"BaltCoGo" Problem Reporter</a></td>
     <td>JSON Data File and CitySourced API</td>
-    <td><ul><li>Front-end UI is an Angular SPA.<li>Data is passed via the <a href="https://services.baltimorecountymd.gov/swagger/ui/index#!/BaltCoGo/CreateReport_Post">BCG web service</a> to the CitySourced API.<li>Categories and issue types are controlled via a <a href="http://resources.baltimorecountymd.gov/Assets/js/page-specific/BaltCoGo/categories.json">JSON file</a> maintained by Web Services.<li><a href="https://github.com/baltimorecounty/baltimorecountymd.gov-assets/wiki/BaltCoGo-Service-Request-Reporter-Configuration">View more information on front-end configuration.</a></ul</td>
+    <td><ul><li>Front-end UI is an Angular SPA.<li>Data is passed via the <a href="https://services.baltimorecountymd.gov/swagger/ui/index#!/BaltCoGo/CreateReport_Post">BCG web service</a> to the CitySourced API.<li>Categories and issue types are controlled via a <a href="http://resources.baltimorecountymd.gov/Assets/js/page-specific/BaltCoGo/categories.json">JSON file</a> maintained by Web Services.</ul>
+<p><a href="https://github.com/baltimorecounty/baltimorecountymd.gov-assets/wiki/BaltCoGo-Service-Request-Reporter-Configuration">More information on front-end configuration.</a></p></td>
   </tr>
 </table>
 
@@ -27,6 +28,12 @@ Unless noted below, all web pages are standard Site Executive content pages.
     <td><a href="https://www.baltimorecountymd.gov/agencies/animalservices/spay-neuter.html#request">Animal Services Spay/Neuter Calculator</a></td>
     <td>JavaScript File</td>
     <td><ul><li>The spay/neuter calculator is a small React-based decision tree.<li>The decision logic is maintained in a more <a href="http://resources.baltimorecountymd.gov/Assets/js/page-specific/animal-services/spay-neuter/spay-neuter.questionnaire.js">human-readable JS file</a> that can be updated by Web Services.<li>Updates generally occur a few times a year when the agency's grants and eligibility requirements change.</ul></td>
+  </tr>
+  <tr>
+    <td><a href="https://www.baltimorecountymd.gov/Agencies/circuit/dailydocket/index.html">Daily Docket</a></td>
+    <td>.DAT file via BCG Web Service</td>
+    <td><ul><li>The docket file is provided via a vendor and pulled via another server.<li>The data is parsed by our web service, output as JSON and displayed on the web via a Handlebars template.<li>Because the data is vendor provided, we cannot change the content in any way.</ul>
+<p><a href=https://github.com/baltimorecounty/baltimorecountymd.gov-assets/wiki/Circuit-Court-Docket">More information on front-end configuration.</a></p></td>
   </tr>
 </table>
 
