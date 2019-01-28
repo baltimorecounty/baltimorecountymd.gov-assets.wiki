@@ -76,7 +76,7 @@ Verify the following links open the reporter with pre-selected categories:
 1. Visit www.baltimorecountymd.gov/followup and verify the number works.
 1. When testing is complete, close the issue in CitySourced.
 
-##JSON Properties
+## JSON Properties
 
 <table>
   <tr>
